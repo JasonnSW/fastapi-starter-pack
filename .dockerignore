@@ -1,0 +1,14 @@
+.git
+__pycache__/
+*.py[cod]
+.DS_Store
+.venv
+env/
+venv/
+node_modules/
+dist/
+build/
+.pytest_cache/
+.coverage
+.env
+.env.*
